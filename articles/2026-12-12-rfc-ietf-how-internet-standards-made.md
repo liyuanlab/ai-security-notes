@@ -1,6 +1,6 @@
 # RFC 是谁定的？读懂 IETF、IRTF、IAB 和互联网标准的来历
 
-*历元技术笔记*
+*历元AI实验室 · AI安全笔记*
 
 > 你查任何协议——TCP、DNS、HTTP、TLS、Ed25519——最终都会落到一篇「RFC」。那么 RFC 是谁写的、凭什么算数？本文把 RFC 的来历、rfc-editor.org 的权威从何而来，以及背后三个机构 IETF / IRTF / IAB 的分工讲清楚。科普向。
 

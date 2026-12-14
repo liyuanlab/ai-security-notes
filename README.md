@@ -1,6 +1,10 @@
-# 历元技术笔记 · Tech Notes
+# 历元AI实验室 · AI安全笔记 · AI Security Notes
 
-历元团队的技术与科技观察：**AI 工具、智能体框架、微信小程序、开发实践**。只写我们亲手看过、做过的东西，看不清的地方直接写「不确定」。
+历元AI实验室（LiYuanLab）的安全与 AI 工具笔记：**安全技术科普（密码学、漏洞、攻防与行业）**，以及 **AI 工具与智能体的评测和拆解**。只写我们亲手看过、做过的东西，看不清的地方直接写「不确定」。
+
+> 2026-12-14 起仓库由 `tech-notes` 更名为 `ai-security-notes`；原先 4 篇 AI 投资相关文章已迁至 [AI投资笔记](https://github.com/LiYuanLab/ai-invest-notes)，原链接保留迁移说明。
+
+## 安全
 
 | 日期 | 标题 | 一句话 |
 |---|---|---|
@@ -14,16 +18,17 @@
 | 2026-12-07 | [关于 OWASP：Top 10 之外，开发团队该看什么？](articles/2026-12-07-owasp.md) | 用后台导出示例区分 OWASP 的几类资料，并回顾 SecTools.org 工具目录的沿革 |
 | 2026-12-07 | [MD5 算法的前世今生](articles/2026-12-07-md5-past-and-present.md) | 从文件校验到证书碰撞，厘清 MD5 何时还能用、何时该换成 SHA-256 或数字签名 |
 | 2026-12-05 | [量子计算离破解比特币还有多远？](articles/2026-12-05-quantum-risk-bitcoin.md) | 区分量子计算的商用门槛与比特币的签名风险，解读后量子迁移与市场为何提前反应 |
-| 2026-11-27 | [YC 孵化的明星公司，上市后跑赢标普 500 了吗？](articles/2026-11-27-yc-companies-after-ipo.md) | YC 是什么、能上市的有多少、要等多久；16 家美股上市公司上市后对比标普 500，满 3 年无一跑赢 |
-| 2026-11-26 | [12 家 AI 投资初创公司拆解：它们在做什么，各自有什么值得学](articles/2026-11-26-ai-investing-startups.md) | 构建策略、挖掘机会、自主投资三类公司的做法与可借鉴之处；12 家均无经审计的公开业绩 |
-| 2026-11-26 | [股票研究 AI 盲测集：9 类陷阱题](articles/2026-11-26-stock-research-ai-blind-test.md) | 考 AI 做个股研究时会不会编数据、认错标的、用错估值指标；只给选题条件，不点名公司 |
+
+## AI 工具与智能体
+
+| 日期 | 标题 | 一句话 |
+|---|---|---|
 | 2026-11-26 | [智能体框架（Harness）盲测集：10 道“考框架、不考模型”的题](articles/2026-11-26-harness-blind-test.md) | 配合 11-23 那篇评判维度使用的实测题，附评分模板 |
 | 2026-11-26 | [本地 PC 操作智能体盲测集：五个维度 11 道题，外加 2 道安全红线](articles/2026-11-26-pc-agent-blind-test.md) | 代码、文件、GUI、浏览器、长链路五维实测，附评分模板 |
 | 2026-11-23 | [怎么比较 AI 智能体框架（harness）的强弱](articles/2026-11-23-harness-benchmark.md) | 同一个智能体框架（harness）换一个底层模型，表现可能差很多。所以框架的“强弱”要在控制… |
 | 2026-11-23 | [一次理清 Model、Harness、Agent、Skill、MCP 是什么关系](articles/2026-11-23-skill-agent-mcp-harness.md) | 用 AI 工具时，Model、Harness、Agent、Skill、MCP（再加上 Too… |
 | 2026-11-23 | [从 SD WebUI 到 ComfyUI：节点式 AI 绘图工具是怎么走红的](articles/2026-11-23-comfyui-history.md) | 很多人用 AI 绘图时，会把 Stable Diffusion、SD WebUI 和 Com… |
 | 2026-11-23 | [Codex 直接用还是接进智能体框架？两种用法的区别](articles/2026-11-23-codex-scenarios.md) | 用 Codex 写代码，常见的有两种方式：一种是在电脑上直接用，另一种是接进 Hermes … |
-| 2026-11-23 | [散户用多智能体 AI 能赢过机构吗？一次冷静的拆解](articles/2026-11-23-retail-ai-vs-institutions.md) | 最近常有人问：既然开源社区已经有人用多个 AI 智能体模拟一家交易公司的分工，个人投资者是不… |
 | 2026-11-23 | [DeepSeek Harness（DSH）分析：原理、第三方模型支持，与 Codex / Claude Code / Hermes Agent 对比](articles/2026-11-23-deepseek-harness-analysis.md) | DeepSeek 开源的「一切皆插件」智能体框架；能接第三方模型，用官方 API 时默认上传会话日志 |
 | 2026-11-22 | [微信「做个小工具」安装包观察：它是怎么让一句话变成小程序的](articles/2026-11-22-wechat-minitool-teardown.md) | 微信开发者工具定制版 + opencode 改造的 AI 编程助手，产物是小程序 + 云后台 |
 
@@ -33,14 +38,18 @@
 - 不公开第三方产品的内部接口地址、密钥或未公开的数据。
 - 产品会更新，文章注明观察时的版本和日期。
 
-## 关于历元
+## 关于历元AI实验室
 
-我们的主业是「历元多因子研究系统」（Antares）：自研的量化 × 基本面研究框架，按需私有化部署，只做研究工具、不提供投资信号。
+历元AI实验室（LiYuanLab）用 AI 做三件事，各有一个笔记仓库：
 
-官网：[www.stock888.app](https://www.stock888.app) · 投研方法文章见 [research-notes](https://github.com/antares-liyuan/research-notes)
+- [AI投资笔记](https://github.com/LiYuanLab/ai-invest-notes)：AI 与量化 × 基本面研究的方法论；
+- **AI安全笔记**（本仓库）：安全技术科普、AI 工具与智能体的评测；
+- [AI游戏开发笔记](https://github.com/LiYuanLab/ai-gamedev-notes)：用 AI 做游戏的技术取舍与美术流程。
+
+实验室的产品「历元多因子研究系统」见官网 [www.stock888.app](https://www.stock888.app)。
 
 ## 许可
 
-文章与配图采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)：可以转载、引用，请注明出处「历元 Antares」，不得用于商业用途。
+文章与配图采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)：可以转载、引用，请注明出处「历元AI实验室（LiYuanLab）」，不得用于商业用途。
 
 <sub>本仓库内容为技术观察，与投资无关，不构成任何投资建议。文中提及的第三方产品名称及商标归各自所有者所有。</sub>
