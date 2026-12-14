@@ -4,6 +4,7 @@
 
 | 日期 | 标题 | 一句话 |
 |---|---|---|
+| 2026-12-14 | [从 CTF 到 Pwn2Own：黑客比赛与安全峰会这三十年](articles/2026-12-14-ctf-hacker-conferences.md) | CTF 赛制沿革与 AI 冲击，Black Hat/DEF CON 近十年变化，Pwn2Own、天府杯、GeekPwn(GEEKCON) 三个真实产品破解赛对比 |
 | 2026-12-12 | [RFC 是谁定的？读懂 IETF、IRTF、IAB 和互联网标准的来历](articles/2026-12-12-rfc-ietf-how-internet-standards-made.md) | 从 RFC 1(1969) 到 rfc-editor.org 的权威来源, 以及 IETF(工程)/IRTF(研究)/IAB(架构) 三机构分工与互联网标准制定全流程 |
 | 2026-12-11 | [后量子密码到底是什么？2027 是"全都要换"的大限吗？](articles/2026-12-11-post-quantum-migration.md) | 讲清后量子(PQC)是什么、与量子通信的区别，澄清"2027 全行业强制"的误解，梳理全球(2030–2035)与中国(国标 2027–2028、金融团体标准)的真实迁移时间表 |
 | 2026-12-11 | [从 SSH 密钥到比特币：椭圆曲线、离散对数，和这次"沉睡比特币被唤醒"](articles/2026-12-11-ssh-keys-ecc-quantum-scare.md) | 从 SSH 密钥算法讲起，厘清 RSA(大质数) 与 Ed25519/ECDSA(椭圆曲线离散对数) 的区别、比特币选 secp256k1 的原因，以及这次量子传言下沉睡地址被唤醒的真实机制 |
