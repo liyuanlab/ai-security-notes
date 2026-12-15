@@ -50,7 +50,7 @@
 - **AI安全笔记**（本仓库）：安全技术科普、AI 工具与智能体的评测；
 - [AI游戏开发笔记](https://github.com/LiYuanLab/ai-gamedev-notes)：用 AI 做游戏的技术取舍与美术流程。
 
-实验室的产品「历元多因子研究系统」见官网 [www.stock888.app](https://www.stock888.app)。
+实验室官网 [liyuanlab.ai](https://liyuanlab.ai)；产品「历元智能投研系统」见 [invest.liyuanlab.ai](https://invest.liyuanlab.ai)，「历元网络安全威胁情报系统」见 [vul.liyuanlab.ai](https://vul.liyuanlab.ai)。
 
 ## 许可
 
