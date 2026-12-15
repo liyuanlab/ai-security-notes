@@ -8,6 +8,10 @@
 
 | 日期 | 标题 | 一句话 |
 |---|---|---|
+| 2026-12-15 | [斯诺登事件：来龙去脉与十几年后的持续影响](articles/2026-12-15-snowden-affair-and-legacy.md) | 斯诺登事件系列①：从 CIA/NSA 外包商到香港出逃、莫斯科流亡，主要曝光项目，美国改革的成与不成，以及加密普及、数据主权、AI 时代的回响 |
+| 2026-12-15 | [PRISM 与 Upstream 技术细节，及斯诺登事件对中国网络安全政策的影响](articles/2026-12-15-prism-upstream-china-policy.md) | 系列②：702 条下的服务商取数与骨干网截取、XKEYSCORE 与 QUANTUM 注入；以及网信体制、网安法与数据三法、信创与反向归因的来龙去脉 |
+| 2026-12-15 | [什么叫"技术归因"？以及中美普通人怎么看本国政府的网络监控](articles/2026-12-15-cyber-attribution-surveillance-views.md) | 系列③：归因的三个层次、常用证据与伪旗难点（APT1 与西工大两例）；两国不同人群对本国监控的主流看法与民调局限 |
+| 2026-12-15 | [国密算法与国际算法的技术对比](articles/2026-12-15-sm-crypto-vs-international.md) | 系列④：SM2/SM3/SM4/SM9/ZUC 对 RSA、ECC、SHA-256、AES 的结构、强度与生态差距，以及后量子时代的"密码主权" |
 | 2026-12-14 | [从 CTF 到 Pwn2Own：黑客比赛与安全峰会这三十年](articles/2026-12-14-ctf-hacker-conferences.md) | CTF 赛制沿革与 AI 冲击，Black Hat/DEF CON 近十年变化，Pwn2Own、天府杯、GeekPwn(GEEKCON) 三个真实产品破解赛对比 |
 | 2026-12-12 | [RFC 是谁定的？读懂 IETF、IRTF、IAB 和互联网标准的来历](articles/2026-12-12-rfc-ietf-how-internet-standards-made.md) | 从 RFC 1(1969) 到 rfc-editor.org 的权威来源, 以及 IETF(工程)/IRTF(研究)/IAB(架构) 三机构分工与互联网标准制定全流程 |
 | 2026-12-11 | [后量子密码到底是什么？2027 是"全都要换"的大限吗？](articles/2026-12-11-post-quantum-migration.md) | 讲清后量子(PQC)是什么、与量子通信的区别，澄清"2027 全行业强制"的误解，梳理全球(2030–2035)与中国(国标 2027–2028、金融团体标准)的真实迁移时间表 |
